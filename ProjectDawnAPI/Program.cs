@@ -18,7 +18,7 @@ app.UseHttpsRedirection();
 
 var summaries = new[]
 {
-    "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering","Scorching","Very Hot","Very Cold","Very Cool"
+    "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering","Scorching","Very Hot","Very Cold","Very Cool weather"
 };
 
 app.MapGet("/weatherforecast", () =>
