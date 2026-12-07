@@ -23,6 +23,7 @@ var summaries = new[]
 
 app.MapGet("/weatherforecast", () =>
     {
+        Console.WriteLine("Calling weatherforecast");
         var forecast = Enumerable.Range(1, 5).Select(index =>
                 new WeatherForecast
                 (
@@ -35,6 +36,14 @@ app.MapGet("/weatherforecast", () =>
     })
     .WithName("GetWeatherForecast")
     .WithOpenApi();
+
+app.MapGet("/health", () =>
+{
+    
+    Console.WriteLine("Calling health");
+    Console.WriteLine("Logging Healthly");
+    return "healthy";
+});
 
 app.Run();
 
