@@ -38,12 +38,13 @@ app.MapGet("/weatherforecast", () =>
     .WithOpenApi();
 
 app.MapGet("/health", () =>
-{
-    
-    Console.WriteLine("Calling health");
-    Console.WriteLine("Logging Healthly");
-    return "healthy";
-});
+    {
+        
+        Console.WriteLine("Calling health");
+        Console.WriteLine("Healthy");
+        return Results.Ok(true);
+    }
+    );
 
 app.Run();
 
