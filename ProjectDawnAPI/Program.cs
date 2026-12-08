@@ -40,8 +40,8 @@ app.MapGet("/weatherforecast", () =>
 app.MapGet("/health", () =>
 {
     Console.WriteLine("Calling health");
-    Console.WriteLine("Health Check Successful");
-    return Results.Ok(true);
+    Console.WriteLine("Health Check Successful - new changes");
+    return Results.Ok("true-new changes");
 });
 
 app.Run();
