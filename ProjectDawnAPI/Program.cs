@@ -42,6 +42,7 @@ app.MapGet("/health", () =>
         
         Console.WriteLine("Calling health");
         Console.WriteLine("Healthy");
+        Console.WriteLine("New Endpoint Changes");
         return Results.Ok(true);
     }
     );
